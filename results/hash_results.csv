@@ -1,0 +1,5 @@
+data_type,file_name,size_bytes,sha256,raw_detection,normalized_detection
+Original,test_sample.txt,29,d25d6d831313836d7232a0cc76659dbd206ac8e3a3ccbf1bfa13db9295c33b09,True,True
+Base64,base64.txt,40,86887bd0561ab74c09664725c98bef6f49bf7c7a35b8b3d1d9429f67085f13d9,False,True
+Hex,hex.txt,58,64f41fec2b8c45db7992140a26f07413fa2e892a8493208794faa42d531244e7,False,True
+URL,url.txt,37,860a3eba5c23b7e509c1089580e6f692d47c98de0fc8fcc0ce884c56e8cecbf2,False,True
